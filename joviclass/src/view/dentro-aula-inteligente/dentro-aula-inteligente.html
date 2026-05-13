@@ -22,12 +22,13 @@
 
       <!-- PRÉVIA -->
       <div class="previa">
-        <span>PRÉVIA DA IMAGEM</span>
+        <img id="foto-previa" src="" alt="Prévia da imagem" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+        <span id="previa-texto">PRÉVIA DA IMAGEM</span>
       </div>
 
       <!-- AÇÕES -->
       <button class="btn-acao"><i class="fa-solid fa-display" aria-hidden="true"></i> &nbsp; FAZER SLIDES</button>
-      <button class="btn-acao"><i class="fa-solid fa-download" aria-hidden="true"></i> &nbsp; SALVAR NA GALERIA</button>
+      <button class="btn-acao" id="btn-salvar"><i class="fa-solid fa-download" aria-hidden="true"></i> &nbsp; SALVAR NA GALERIA</button>
       <button class="btn-acao" onclick="window.location.href='../dentro-calendario/dentro-calendario.html'">
         <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> &nbsp; ADICIONAR AO CALENDÁRIO
       </button>
@@ -36,5 +37,29 @@
 
     </div>
   </div>
+
+  <script>
+    const foto = sessionStorage.getItem("fotoAulaInteligente");
+    const imgEl = document.getElementById("foto-previa");
+    const textoEl = document.getElementById("previa-texto");
+
+    if (foto) {
+      imgEl.src = foto;
+      imgEl.onload = () => {
+        imgEl.style.display = "block";
+        textoEl.style.display = "none";
+      };
+    }
+
+    document.getElementById("btn-salvar").addEventListener("click", () => {
+      if (!foto) { alert("Nenhuma imagem para salvar."); return; }
+      const link = document.createElement("a");
+      link.href = foto;
+      link.download = "aula-inteligente-joviclass.png";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    });
+  </script>
 </body>
 </html>

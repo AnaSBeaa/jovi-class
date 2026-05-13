@@ -12,12 +12,15 @@
   <div class="pagina">
 
     <!-- ÁREA DA CÂMERA -->
-    <div class="camera"><i class="fa-solid fa-camera icon-camera" aria-hidden="true"></i></div>
+    <div class="camera">
+      <video id="video" autoplay playsinline></video>
+      <canvas id="canvas" style="display:none;"></canvas>
+    </div>
 
     <!-- BARRA INFERIOR -->
     <div class="barra">
       <a href="../home/home.html" class="btn-home" aria-label="Home"><i class="fa-solid fa-house" aria-hidden="true"></i></a>
-      <button class="btn-foto" onclick="window.location.href='../dentro-aula-inteligente/dentro-aula-inteligente.html'"></button>
+      <button class="btn-foto" id="btn-foto"></button>
       <button class="btn-galeria" onclick="window.location.href='../dentro-aula-inteligente/dentro-aula-inteligente.html'">
         <span><i class="fa-solid fa-images" aria-hidden="true"></i></span>
         <span>GALERIA</span>
@@ -25,5 +28,7 @@
     </div>
 
   </div>
+
+  <script src="./script.js"></script>
 </body>
 </html>
