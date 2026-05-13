@@ -1,0 +1,40 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(180deg, #6a0dad, #9b30ff, #b06aff);
+
+  min-height: 100dvh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+/* LOGO */
+.logo {
+  position: relative;
+  display:flex;
+  align-items: center;
+}
+
+/* IMAGEM PRINCIPAL */
+.logo-jovi {
+  width: min(90vw, 600px);
+  height: auto;
+}
+
+/* TEXTO */
+.logo-class {
+  width: min(45vw, 300px);
+
+  position: absolute;
+
+  top: 47%;
+  left: 70%;
+
+  transform: translateX(-50%);
+}

@@ -1,0 +1,128 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: white;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  background-color: white;
+}
+
+/* TOPO */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #e9d5ff;
+}
+
+/* BOTÃO VOLTAR */
+.voltar {
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: bold;
+  color: #5b0eac;
+  cursor: pointer;
+}
+
+/* ÍCONE */
+.icone {
+  font-size: 32px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 20px;
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* BOTÃO FILTRO */
+.btn-filtro {
+  display:inline-block;
+  width:auto;
+  background-color: #d8b4fe;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1a0030;
+  cursor: pointer;
+}
+
+/* GRADE DO CALENDÁRIO */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+/* CÉLULA DO DIA */
+.dia {
+  background-color: #d8b4fe;
+  border-radius: 8px;
+  padding: 8px 6px;
+  min-height: 72px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+
+.dia:hover {
+  background-color: #c4a0f5;
+}
+
+/* NÚMERO DO DIA */
+.dia-num {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1a0030;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* BOTÃO ADICIONAR NOTA */
+.btn-nota {
+  background-color: #9b30ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 2px 4px;
+  font-size: 10px;
+  cursor: pointer;
+  width: 100%;
+  height: 20px;
+  margin-top: 50px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  .grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+

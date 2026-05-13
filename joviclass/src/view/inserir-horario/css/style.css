@@ -1,0 +1,118 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #f5edff;
+  min-height: 100vh;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  max-width: 700px;
+  min-height: 100vh;
+  margin: auto;
+  background-color: white;
+}
+
+/* TOPO */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #e9d5ff;
+}
+
+/* BOTÃO VOLTAR */
+.voltar {
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: bold;
+  color: #5b0eac;
+  cursor: pointer;
+}
+
+/* ÍCONE */
+.icone {
+  font-size: 32px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 20px;
+}
+
+/* GRADE DOS CAMPOS */
+.grade-campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* BLOCO DE CAMPO */
+.campo-bloco {
+  background-color: #d8b4fe;
+  border-radius: 12px;
+  padding: 14px;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+.campo-label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1a0030;
+  margin-bottom: 8px;
+}
+
+/* CAMPO DE TEXTO */
+.campo-texto {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #888;
+  width: 100%;
+  resize: none;
+  flex: 1;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* BOTÃO SALVAR */
+.btn-salvar {
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  letter-spacing: 1px;
+}
+
+.btn-salvar:hover {
+  background-color: #5b0eac;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  .grade-campos {
+    grid-template-columns: 1fr;
+  }
+}
+

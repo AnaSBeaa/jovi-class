@@ -1,0 +1,189 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #f5edff;
+  min-height: 100vh;
+}
+
+/* PÃGINA */
+.pagina {
+  width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  background-color: white;
+}
+
+/* TOPO */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #e9d5ff;
+}
+
+/* BOTÃƒO VOLTAR */
+.voltar {
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: bold;
+  color: #5b0eac;
+  cursor: pointer;
+}
+
+/* ÃCONE */
+.icone {
+  font-size: 32px;
+}
+
+/* CONTEÃšDO */
+.conteudo {
+  padding: 20px;
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* BOTÃO FILTRO */
+.btn-filtro {
+  display:inline-block;
+  width:auto;
+  background-color: #d8b4fe;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1a0030;
+  cursor: pointer;
+}
+
+
+/* ÃREA DA NOTA */
+.area-nota {
+  background-color: #d8b4fe;
+  border-radius: 12px;
+  padding: 16px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* BOTÃƒO INSERIR DOCUMENTO */
+.btn-inserir {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1a0030;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* CAMPO DE TEXTO */
+.campo-nota {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #888;
+  width: 100%;
+  resize: none;
+  flex: 1;
+  min-height: 300px;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+
+/* MODAL */
+.modal-fundo {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(180, 140, 255, 0.6);
+  z-index: 200;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-fundo.aberto {
+  display: flex;
+}
+
+.modal-caixa {
+  background: #d8b4fe;
+  border-radius: 16px;
+  padding: 20px;
+  width: 90%;
+  max-width: 320px;
+  position: relative;
+}
+
+/* BOTÃƒO FECHAR */
+.modal-fechar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #5b0eac;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* GRADE DA GALERIA */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+/* ITEM DA GALERIA */
+.galeria-item {
+  background: #1a0030;
+  border-radius: 8px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 11px;
+}
+
+/* ITEM ADICIONAR */
+.galeria-add {
+  background: #c4a0f5;
+  border-radius: 8px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  color: #1a0030;
+  cursor: pointer;
+}
+

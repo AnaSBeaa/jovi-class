@@ -1,0 +1,160 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(180deg, #7c3aed, #9b30ff, #b06aff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  max-width: 500px;
+  min-height: 100vh;
+  padding: 60px 30px 40px 30px;
+}
+
+/* TÍTULO */
+.titulo {
+  font-size: 34px;
+  font-weight: 900;
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* ABAS */
+.tabs {
+  display: flex;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  padding: 4px;
+  margin-bottom: 50px;
+}
+
+/* ABA */
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 22px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  display: block;
+}
+
+.tab.ativo {
+  background-color: #5b0eac;
+  color: white;
+}
+
+.tab.inativo {
+  background: transparent;
+  color: white;
+}
+
+/* LABEL */
+.label {
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* CAMPO */
+.campo {
+  width: 100%;
+  background: rgba(200, 150, 255, 0.4);
+  border: none;
+  border-radius: 12px;
+  padding: 18px 16px;
+  font-size: 15px;
+  color: white;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.campo::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* BOTÃO */
+.btn-acessar {
+  background-color: white;
+  color: #1a0030;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 60%;
+  margin: 10px auto 0 auto;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.btn-acessar:hover {
+  background-color: #e9d5ff;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  
+  .titulo{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+  }
+
+  .tabs{
+    margin-top: 120px;
+  }
+
+  .label {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.tab.ativo {
+  background-color: #5b0eac;
+  color: white;
+  font-size: 18px;
+}
+
+.tab.inativo {
+  background: transparent;
+  color: white;
+  font-size: 18px;
+}
+
+.btn-acessar {
+  font-size: 18px;
+}
+
+  .pagina {
+    padding: 40px 20px 30px 20px;
+  }
+
+}
+

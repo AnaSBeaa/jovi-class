@@ -1,0 +1,104 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #000;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  max-width: 700px;
+  min-height: 100vh;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ÁREA DA CÂMERA */
+.camera {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  opacity: 0.5;
+}
+
+.icon-camera {
+  font-size: 84px;
+  color: #d8b4fe;
+}
+
+/* BARRA INFERIOR */
+.barra {
+  position:fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #d8b4fe;
+  padding: 16px 40px 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* BOTÃO HOME */
+.btn-home {
+  font-size: 30px;
+  text-decoration: none;
+  color: #1a0030;
+}
+
+/* BOTÃO DE FOTO */
+.btn-foto {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 7px solid #c4a0f5;
+  background: white;
+  cursor: pointer;
+}
+
+.btn-foto:hover {
+  background: rgba(196, 160, 245, 0.1);
+}
+
+/* BOTÃO GALERIA */
+.btn-galeria {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-galeria span:first-child {
+  font-size: 28px;
+}
+
+.btn-galeria span:last-child {
+  font-size: 11px;
+  font-weight: bold;
+  color: #1a0030;
+  letter-spacing: 0.5px;
+}
+
+.btn-galeria span i {
+  font-size: 34px;
+  color: #1a0030;
+}
+

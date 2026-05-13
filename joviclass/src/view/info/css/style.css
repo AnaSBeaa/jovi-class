@@ -1,0 +1,168 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: white;
+  min-height: 100vh;
+  margin-bottom: 20px;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  max-width: 700px;
+  min-height: 100vh;
+  margin: auto;
+  background-color: white;
+}
+
+/* TOPO */
+.topo {
+  background-color: #e9d5ff;
+  height: 55px;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 20px;
+  padding-bottom: 80px;
+}
+
+/* TÍTULO DA PÁGINA */
+.titulo-pagina {
+  background-color: #d8b4fe;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1a0030;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+/* CARD INFO */
+.card-info {
+  background-color: #f5edff;
+  border: 1.5px solid #c4a0f5;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+/* ÍCONE */
+.icone {
+  font-size: 30px;
+  flex-shrink: 0;
+}
+
+.icon-feature {
+  font-size: 34px;
+  color: #5b0eac;
+}
+
+/* SUBTÍTULOS */
+.subtitulos {
+  background-color: #7c3aed;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+/* DESCRIÇÃO */
+.descricao {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #e9d5ff;
+  display: flex;
+  justify-content: center;
+  gap: 130px;
+  padding: 10px 0 12px 0;
+  border-top: 1px solid #c4a0f5;
+}
+
+/* LINK DA NAVBAR */
+.navbar a {
+  text-decoration: none;
+  font-size: 26px;
+  color: #5b0eac;
+  padding: 8px 12px;
+  border-radius: 50%;
+}
+
+.navbar a.ativo {
+  background-color: #c4a0f5;
+}
+
+.icon-nav {
+  font-size: 24px;
+}
+
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+
+  .navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #e9d5ff;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px 0 16px 0;
+  border-top: 1px solid #c4a0f5;
+}
+
+/* LINK DA NAVBAR */
+.navbar a {
+  text-decoration: none;
+  font-size: 26px;
+  color: #5b0eac;
+  padding: 8px 12px;
+  border-radius: 50%;
+}
+
+.navbar a.ativo {
+  background-color: #c4a0f5;
+}
+
+.icon-nav {
+  font-size: 22px;
+}
+
+}
+

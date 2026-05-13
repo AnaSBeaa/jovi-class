@@ -1,0 +1,154 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML E BODY */
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #f5edff;
+  min-height: 100vh;
+}
+
+/* PÁGINA */
+.pagina {
+  width: 100%;
+  min-height: 100vh;
+  background-color: white;
+}
+
+/* TOPO */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 20px;
+
+  background-color: #e9d5ff;
+}
+
+/* BOTÃO VOLTAR */
+.voltar {
+  border: none;
+  background: none;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  color: #5b0eac;
+
+  cursor: pointer;
+}
+
+/* ÍCONE */
+.icone {
+  font-size: 32px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 20px;
+}
+
+/* BOTÃO INSERIR */
+.btn-inserir {
+  width: 100%;
+
+  background-color: #d8b4fe;
+
+  border: none;
+  border-radius: 12px;
+
+  padding: 14px 20px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  color: #1a0030;
+
+  cursor: pointer;
+
+  text-align: center;
+
+  margin-bottom: 20px;
+}
+
+.btn-inserir:hover {
+  background-color: #c4a0f5;
+}
+
+/* BLOCO DE DIA */
+.dia-nome {
+  width: 100%;
+
+  background-color: #f5edff;
+
+  border: 1px solid #c4a0f5;
+
+  padding: 12px 16px;
+
+  font-size: 15px;
+  font-weight: bold;
+
+  color: #1a0030;
+}
+
+/* BOTÃO ADICIONAR AULA */
+.dia-adicionar {
+  width: 100%;
+
+  background-color: #c4a0f5;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  font-size: 13px;
+
+  color: #1a0030;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  text-align: left;
+
+  margin-bottom: 12px;
+}
+
+.dia-adicionar:hover {
+  background-color: #b388ff;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+
+  .conteudo {
+    padding: 16px;
+  }
+
+  .btn-inserir,
+  .dia-nome,
+  .dia-adicionar {
+    font-size: 15px;
+  }
+
+  .icone {
+    font-size: 28px;
+  }
+
+}

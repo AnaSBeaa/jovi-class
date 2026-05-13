@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jovi Class - Nota do Dia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="../../assets/icons/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="../../assets/icons/fontawesome/css/solid.min.css">
+</head>
+<body>
+  <div class="pagina">
+
+    <!-- TOPO -->
+    <div class="topo">
+      <button class="voltar" onclick="window.location.href='../calendario/calendario.html'">← VOLTAR</button>
+      <div class="icone"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></div>
+    </div>
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo">
+
+      <!-- FILTROS -->
+     <div class="filtros">
+        <select class="btn-filtro">
+          <option>2026</option>
+          <option>2025</option>
+          <option>2024</option>
+          <option>2023</option>
+          <option>2022</option>
+          <option>2021</option>
+          <option>2020</option>
+          <option>2019</option>
+          <option>2018</option>
+          <option>2017</option>
+          <option>2016</option>
+        </select>
+
+        <select class="btn-filtro">
+          <option>Janeiro</option>
+          <option>Fevereiro</option>
+          <option>Março</option>
+          <option>Abril</option>
+          <option>Maio</option>
+          <option>Junho</option>
+          <option>Julho</option>
+          <option>Agosto</option>
+          <option>Setembro</option>
+          <option>Outubro</option>
+          <option>Novembro</option>
+          <option>Dezembro</option>
+        </select>
+      </div>
+
+      <!-- ÁREA DA NOTA -->
+      <div class="area-nota">
+        <button class="btn-inserir" onclick="abrirModal()"><i class="fa-solid fa-download" aria-hidden="true"></i> INSERIR DOCUMENTO</button>
+        <textarea class="campo-nota" placeholder="DIGITE ALGO..."></textarea>
+      </div>
+
+    </div>
+
+    <!-- MODAL DE ARQUIVOS -->
+    <div class="modal-fundo" id="modal-arqs">
+      <div class="modal-caixa">
+        <button class="modal-fechar" onclick="fecharModal()"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <div class="galeria-grid">
+          <div class="galeria-add">+</div>
+          <div class="galeria-item">IMG.GALERIA</div>
+          <div class="galeria-item">IMG.GALERIA</div>
+          <div class="galeria-item">IMG.GALERIA</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

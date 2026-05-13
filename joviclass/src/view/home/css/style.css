@@ -1,0 +1,245 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #f5edff;
+  min-height: 100vh;
+  margin-bottom: 60px;
+}
+
+/* PÁGINA */
+.pagina {
+  max-width: 11000px;
+  min-height: 100vh;
+  background-color: white;
+
+}
+
+/* TOPO */
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #e9d5ff;
+}
+
+/* SAUDAÇÃO */
+.saudacao {
+  font-size: 20px;
+  color: #1a0030;
+  font-weight: 500;
+}
+
+/* AVATAR */
+.avatar {
+  font-size: 32px;
+  border: 2px solid #7c3aed;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.icon-avatar {
+  font-size: 32px;
+  color: #5b0eac;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 20px;
+  padding-bottom: 20px;
+}
+
+/* CARD GRANDE */
+.card-grande {
+  background-color: white;
+  border: 6px solid #c4a0f5;
+  border-radius: 16px;
+  padding: 5px;
+  text-align: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+.card-grande:hover {
+  background-color: #f5edff;
+}
+
+.card-grande .titulo-card {
+  font-size: 16px;
+  font-weight: bold;
+  color: #5b0eac;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.card-grande .icone-card {
+  font-size: 36px;
+}
+
+.card-grande .icon-card {
+  font-size: 58px;
+  color: #5b0eac;
+}
+
+/* GRADE 2x2 */
+.grid-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+
+}
+
+/* CARD PEQUENO */
+.card-pequeno {
+  background-color: white;
+  border: 6px solid #c4a0f5;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-pequeno:hover {
+  background-color: #f5edff;
+}
+
+.card-pequeno .icone-card {
+  font-size: 44px;
+}
+
+.card-pequeno .icon-card {
+  font-size: 56px;
+  color: #5b0eac;
+}
+
+.card-pequeno .titulo-card {
+  font-size: 16px;
+  font-weight: bold;
+  color: #5b0eac;
+  letter-spacing: 1px;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #e9d5ff;
+  display: flex;
+  justify-content: center;
+  gap: 130px;
+  padding: 10px 0 12px 0;
+  border-top: 1px solid #c4a0f5;
+}
+
+/* LINK DA NAVBAR */
+.navbar a {
+  text-decoration: none;
+  font-size: 26px;
+  color: #5b0eac;
+  padding: 8px 12px;
+  border-radius: 50%;
+}
+
+.navbar a.ativo {
+  background-color: #c4a0f5;
+}
+
+.icon-nav {
+  font-size: 24px;
+}
+
+.titulo-card {
+  font-size: 16px;
+  font-weight: bold;
+  color: #5b0eac;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+body{
+  margin-bottom: 0px;
+}
+
+  .card-grande {
+    padding: 20px;
+  }
+
+  .grid-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .card-pequeno {
+    padding: 20px 15px;
+  }
+
+  .card-pequeno .icone-card {
+    font-size: 34px;
+  }
+
+  .card-grande .icon-card,
+  .card-pequeno .icon-card {
+    font-size: 44px;
+  }
+
+
+  .navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #e9d5ff;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 12px 0 16px 0;
+  border-top: 1px solid #c4a0f5;
+}
+
+/* LINK DA NAVBAR */
+.navbar a {
+  text-decoration: none;
+  font-size: 26px;
+  color: #5b0eac;
+  padding: 8px 12px;
+  border-radius: 50%;
+}
+
+.navbar a.ativo {
+  background-color: #c4a0f5;
+}
+
+.icon-nav {
+  font-size: 22px;
+}
+
+}
+
